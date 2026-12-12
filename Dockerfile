@@ -5,7 +5,7 @@ WORKDIR /app
 # Set up the minimum structure needed to install
 # django_sql_dashboard's dependencies and the package itself
 # in development mode.
-COPY setup.py README.md .
+COPY setup.py README.md ./
 RUN mkdir django_sql_dashboard && pip install -e '.[test]'
 
 # We need to have postgres installed in this container

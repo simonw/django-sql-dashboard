@@ -152,7 +152,6 @@ def _dashboard_index(
               select table_name
                 from information_schema.tables
                 where table_schema = 'public'
-                order by table_name
             ),
             reserved_keywords as (
               select word
